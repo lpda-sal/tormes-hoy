@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T11:19:01+01:00",
+ "generated_at": "2026-12-04T20:46:00+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -12,7 +12,7 @@
   "lon": -5.638355587757416,
   "timezone": "Europe/Madrid"
  },
- "status": "stale",
+ "status": "ok",
  "source": {
   "name": "openmeteo",
   "label": "Open-Meteo",
@@ -21,7 +21,7 @@
  "data": {
   "date": "2026-12-04",
   "threshold": 3,
-  "now": 1.35,
+  "now": 0.0,
   "now_level": "low",
   "max": 2.75,
   "max_time": "14:00",
