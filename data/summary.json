@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T20:37:22+01:00",
+ "generated_at": "2026-12-04T11:19:01+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -13,14 +13,14 @@
   "timezone": "Europe/Madrid"
  },
  "weather_now": {
-  "status": "ok",
+  "status": "stale",
   "source": {
    "name": "aemet",
    "label": "AEMET",
    "attribution": "© AEMET. Información elaborada por AEMET"
   },
   "fetched_at": "2026-12-03T20:37:22+01:00",
-  "error": null,
+  "error": "GET https://opendata.aemet.es/opendata/api/observacion/convencional/datos/estacion/2870X failed: HTTP Error 429: Too Many Requests",
   "data": {
    "time": "2026-12-03T20:00:00+01:00",
    "station": "2870X",
@@ -35,7 +35,7 @@
   }
  },
  "weather_now_model": {
-  "status": "ok",
+  "status": "stale",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
@@ -55,7 +55,7 @@
   }
  },
  "today": {
-  "status": "ok",
+  "status": "stale",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
@@ -63,64 +63,163 @@
   },
   "data": [
    {
-    "time": "2026-12-03T20:00",
-    "temperature": 4.7,
-    "humidity": 90,
-    "apparent_temperature": 2.1,
+    "time": "2026-12-04T11:00",
+    "temperature": 3.2,
+    "humidity": 84,
+    "apparent_temperature": 0.0,
     "precipitation_probability": 0,
     "precipitation": 0.0,
     "weather_code": 3,
-    "wind_speed": 6.8,
-    "uv": 0.0
+    "wind_speed": 8.3,
+    "uv": 1.35
    },
    {
-    "time": "2026-12-03T21:00",
-    "temperature": 4.3,
-    "humidity": 90,
-    "apparent_temperature": 1.6,
+    "time": "2026-12-04T12:00",
+    "temperature": 4.1,
+    "humidity": 80,
+    "apparent_temperature": 1.0,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 7.6,
+    "uv": 2.15
+   },
+   {
+    "time": "2026-12-04T13:00",
+    "temperature": 4.9,
+    "humidity": 80,
+    "apparent_temperature": 2.0,
     "precipitation_probability": 0,
     "precipitation": 0.0,
     "weather_code": 3,
-    "wind_speed": 6.8,
-    "uv": 0.0
+    "wind_speed": 7.0,
+    "uv": 2.65
    },
    {
-    "time": "2026-12-03T22:00",
-    "temperature": 3.9,
-    "humidity": 90,
-    "apparent_temperature": 1.2,
+    "time": "2026-12-04T14:00",
+    "temperature": 5.5,
+    "humidity": 80,
+    "apparent_temperature": 2.8,
     "precipitation_probability": 0,
     "precipitation": 0.0,
     "weather_code": 3,
-    "wind_speed": 6.6,
+    "wind_speed": 6.5,
+    "uv": 2.75
+   },
+   {
+    "time": "2026-12-04T15:00",
+    "temperature": 5.8,
+    "humidity": 79,
+    "apparent_temperature": 3.3,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 5.5,
+    "uv": 2.4
+   },
+   {
+    "time": "2026-12-04T16:00",
+    "temperature": 6.0,
+    "humidity": 79,
+    "apparent_temperature": 3.6,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 4.8,
+    "uv": 1.7
+   },
+   {
+    "time": "2026-12-04T17:00",
+    "temperature": 5.7,
+    "humidity": 79,
+    "apparent_temperature": 3.2,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 5.0,
+    "uv": 0.85
+   },
+   {
+    "time": "2026-12-04T18:00",
+    "temperature": 5.0,
+    "humidity": 81,
+    "apparent_temperature": 2.6,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 4.7,
+    "uv": 0.15
+   },
+   {
+    "time": "2026-12-04T19:00",
+    "temperature": 4.2,
+    "humidity": 88,
+    "apparent_temperature": 1.8,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 4.5,
     "uv": 0.0
    },
    {
-    "time": "2026-12-03T23:00",
-    "temperature": 3.6,
+    "time": "2026-12-04T20:00",
+    "temperature": 3.1,
+    "humidity": 94,
+    "apparent_temperature": 0.6,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 0,
+    "wind_speed": 5.2,
+    "uv": 0.0
+   },
+   {
+    "time": "2026-12-04T21:00",
+    "temperature": 2.3,
+    "humidity": 96,
+    "apparent_temperature": -0.3,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 45,
+    "wind_speed": 5.4,
+    "uv": 0.0
+   },
+   {
+    "time": "2026-12-04T22:00",
+    "temperature": 2.1,
+    "humidity": 96,
+    "apparent_temperature": -0.4,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 45,
+    "wind_speed": 4.4,
+    "uv": 0.0
+   },
+   {
+    "time": "2026-12-04T23:00",
+    "temperature": 2.1,
     "humidity": 92,
-    "apparent_temperature": 0.8,
+    "apparent_temperature": -0.6,
     "precipitation_probability": 0,
     "precipitation": 0.0,
     "weather_code": 3,
-    "wind_speed": 7.1,
+    "wind_speed": 5.2,
     "uv": 0.0
    }
   ]
  },
  "uv": {
-  "status": "ok",
+  "status": "stale",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
   },
   "data": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "threshold": 3,
-   "now": 0.0,
+   "now": 1.35,
    "now_level": "low",
-   "max": 2.7,
+   "max": 2.75,
    "max_time": "14:00",
    "max_level": "low",
    "protection": null
@@ -146,7 +245,7 @@
   }
  },
  "next_days": {
-  "status": "ok",
+  "status": "stale",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
