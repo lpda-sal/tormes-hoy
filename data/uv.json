@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T03:38:55+01:00",
+ "generated_at": "2026-12-07T14:44:27+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -21,7 +21,7 @@
  "data": {
   "date": "2026-12-07",
   "threshold": 3,
-  "now": 0.0,
+  "now": 2.75,
   "now_level": "low",
   "max": 2.75,
   "max_time": "14:00",
