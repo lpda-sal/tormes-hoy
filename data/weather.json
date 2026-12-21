@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T23:31:13+01:00",
+ "generated_at": "2026-12-21T03:17:08+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -19,19 +19,19 @@
    "label": "AEMET",
    "attribution": "© AEMET. Información elaborada por AEMET"
   },
-  "fetched_at": "2026-12-20T23:31:13+01:00",
+  "fetched_at": "2026-12-21T03:17:08+01:00",
   "error": null,
   "data": {
-   "time": "2026-12-20T23:00:00+01:00",
+   "time": "2026-12-21T02:00:00+01:00",
    "station": "2870X",
    "station_name": "SALAMANCA - HUERTOS URBANOS",
-   "temperature": 3.2,
-   "humidity": 89.0,
-   "wind_speed": 11.9,
-   "wind_gust": 18.7,
-   "wind_direction": 280.0,
+   "temperature": 2.4,
+   "humidity": 94.0,
+   "wind_speed": 7.2,
+   "wind_gust": 16.2,
+   "wind_direction": 250.0,
    "precipitation": 0.0,
-   "pressure": 934.1
+   "pressure": 934.8
   }
  },
  "forecasts": {
@@ -42,7 +42,7 @@
     "label": "AEMET",
     "attribution": "© AEMET. Información elaborada por AEMET"
    },
-   "fetched_at": "2026-12-20T23:31:13+01:00",
+   "fetched_at": "2026-12-21T03:17:08+01:00",
    "error": null,
    "data": {
     "hourly": [
@@ -537,368 +537,104 @@
     "label": "Open-Meteo",
     "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
    },
-   "fetched_at": "2026-12-20T23:31:13+01:00",
+   "fetched_at": "2026-12-21T03:17:08+01:00",
    "error": null,
    "data": {
     "current": {
-     "time": "2026-12-20T23:30",
-     "temperature": 3.0,
-     "apparent_temperature": 0.1,
+     "time": "2026-12-21T03:15",
+     "temperature": 2.6,
+     "apparent_temperature": -0.6,
      "humidity": 92,
-     "weather_code": 1,
-     "wind_speed": 8.0,
-     "wind_gust": 15.5,
-     "wind_direction": 262,
+     "weather_code": 2,
+     "wind_speed": 9.1,
+     "wind_gust": 17.3,
+     "wind_direction": 263,
      "precipitation": 0.0,
      "uv": 0.0
     },
     "hourly": [
      {
-      "time": "2026-12-20T00:00",
-      "temperature": 4.9,
-      "humidity": 88,
-      "apparent_temperature": 0.3,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 20.8,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T01:00",
-      "temperature": 5.3,
-      "humidity": 87,
-      "apparent_temperature": 0.4,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 23.2,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T02:00",
-      "temperature": 5.4,
-      "humidity": 88,
-      "apparent_temperature": 0.7,
-      "precipitation_probability": 3,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 22.2,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T03:00",
-      "temperature": 5.6,
-      "humidity": 89,
-      "apparent_temperature": 1.1,
-      "precipitation_probability": 3,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 20.7,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T04:00",
-      "temperature": 5.9,
-      "humidity": 89,
-      "apparent_temperature": 2.1,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 16.8,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T05:00",
-      "temperature": 5.9,
-      "humidity": 89,
-      "apparent_temperature": 2.0,
-      "precipitation_probability": 0,
-      "precipitation": 0.1,
-      "weather_code": 3,
-      "wind_speed": 17.4,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T06:00",
-      "temperature": 5.7,
-      "humidity": 87,
-      "apparent_temperature": 1.4,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 19.1,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T07:00",
-      "temperature": 5.5,
-      "humidity": 87,
-      "apparent_temperature": 1.0,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 20.5,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T08:00",
-      "temperature": 5.3,
-      "humidity": 85,
-      "apparent_temperature": 0.6,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 21.3,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T09:00",
-      "temperature": 5.3,
-      "humidity": 85,
-      "apparent_temperature": 0.7,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 20.5,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T10:00",
-      "temperature": 5.7,
-      "humidity": 82,
-      "apparent_temperature": 1.0,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 20.9,
-      "uv": 0.1
-     },
-     {
-      "time": "2026-12-20T11:00",
-      "temperature": 6.5,
-      "humidity": 76,
-      "apparent_temperature": 0.8,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 27.9,
-      "uv": 0.75
-     },
-     {
-      "time": "2026-12-20T12:00",
-      "temperature": 7.5,
-      "humidity": 72,
-      "apparent_temperature": 2.4,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 23.2,
-      "uv": 0.65
-     },
-     {
-      "time": "2026-12-20T13:00",
-      "temperature": 8.5,
-      "humidity": 65,
-      "apparent_temperature": 3.1,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 25.1,
-      "uv": 1.3
-     },
-     {
-      "time": "2026-12-20T14:00",
-      "temperature": 8.6,
-      "humidity": 67,
-      "apparent_temperature": 3.6,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 22.9,
-      "uv": 0.95
-     },
-     {
-      "time": "2026-12-20T15:00",
-      "temperature": 8.7,
-      "humidity": 67,
-      "apparent_temperature": 3.7,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 23.2,
-      "uv": 1.15
-     },
-     {
-      "time": "2026-12-20T16:00",
-      "temperature": 8.1,
-      "humidity": 70,
-      "apparent_temperature": 3.3,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 22.3,
-      "uv": 1.2
-     },
-     {
-      "time": "2026-12-20T17:00",
-      "temperature": 7.6,
-      "humidity": 73,
-      "apparent_temperature": 3.1,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 20.2,
-      "uv": 0.8
-     },
-     {
-      "time": "2026-12-20T18:00",
-      "temperature": 6.8,
-      "humidity": 77,
-      "apparent_temperature": 2.5,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 18.1,
-      "uv": 0.15
-     },
-     {
-      "time": "2026-12-20T19:00",
-      "temperature": 6.0,
-      "humidity": 75,
-      "apparent_temperature": 2.0,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 2,
-      "wind_speed": 15.3,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T20:00",
-      "temperature": 5.4,
-      "humidity": 82,
-      "apparent_temperature": 1.8,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 1,
-      "wind_speed": 12.8,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T21:00",
-      "temperature": 4.4,
-      "humidity": 85,
-      "apparent_temperature": 1.0,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 1,
-      "wind_speed": 11.3,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T22:00",
-      "temperature": 3.5,
-      "humidity": 91,
-      "apparent_temperature": 0.5,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 1,
-      "wind_speed": 9.0,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-20T23:00",
-      "temperature": 3.1,
-      "humidity": 91,
-      "apparent_temperature": 0.1,
-      "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 1,
-      "wind_speed": 8.3,
-      "uv": 0.0
-     },
-     {
       "time": "2026-12-21T00:00",
       "temperature": 3.0,
-      "humidity": 93,
-      "apparent_temperature": 0.1,
+      "humidity": 91,
+      "apparent_temperature": -0.0,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 1,
-      "wind_speed": 7.7,
+      "wind_speed": 8.0,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T01:00",
-      "temperature": 2.7,
-      "humidity": 93,
+      "temperature": 2.8,
+      "humidity": 91,
       "apparent_temperature": -0.3,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 2,
-      "wind_speed": 8.0,
+      "wind_speed": 8.4,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T02:00",
       "temperature": 2.6,
-      "humidity": 95,
+      "humidity": 93,
       "apparent_temperature": -0.6,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 2,
-      "wind_speed": 9.5,
+      "wind_speed": 9.1,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T03:00",
       "temperature": 2.6,
-      "humidity": 94,
-      "apparent_temperature": -0.7,
+      "humidity": 92,
+      "apparent_temperature": -0.6,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 2,
-      "wind_speed": 9.7,
+      "wind_speed": 9.0,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T04:00",
       "temperature": 2.5,
-      "humidity": 94,
-      "apparent_temperature": -0.7,
+      "humidity": 92,
+      "apparent_temperature": -0.6,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 2,
-      "wind_speed": 9.3,
+      "wind_speed": 8.6,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T05:00",
       "temperature": 2.4,
-      "humidity": 94,
-      "apparent_temperature": -0.8,
+      "humidity": 92,
+      "apparent_temperature": -0.7,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 9.1,
+      "wind_speed": 8.5,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T06:00",
-      "temperature": 2.8,
-      "humidity": 94,
-      "apparent_temperature": -0.4,
+      "temperature": 2.6,
+      "humidity": 93,
+      "apparent_temperature": -0.8,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 9.4,
+      "wind_speed": 10.4,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T07:00",
-      "temperature": 3.0,
-      "humidity": 94,
-      "apparent_temperature": -0.3,
+      "temperature": 2.9,
+      "humidity": 93,
+      "apparent_temperature": -0.5,
       "precipitation_probability": 3,
       "precipitation": 0.0,
       "weather_code": 3,
@@ -908,232 +644,232 @@
      {
       "time": "2026-12-21T08:00",
       "temperature": 3.0,
-      "humidity": 94,
-      "apparent_temperature": -0.4,
+      "humidity": 93,
+      "apparent_temperature": -0.3,
       "precipitation_probability": 8,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 11.6,
+      "wind_speed": 10.8,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T09:00",
       "temperature": 3.2,
-      "humidity": 94,
-      "apparent_temperature": -0.4,
+      "humidity": 93,
+      "apparent_temperature": -0.1,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 12.4,
+      "wind_speed": 10.5,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T10:00",
-      "temperature": 3.6,
-      "humidity": 92,
-      "apparent_temperature": 0.2,
+      "temperature": 3.7,
+      "humidity": 93,
+      "apparent_temperature": 0.3,
       "precipitation_probability": 3,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 12.1,
-      "uv": 0.2
+      "wind_speed": 11.5,
+      "uv": 0.15
      },
      {
       "time": "2026-12-21T11:00",
-      "temperature": 4.6,
-      "humidity": 90,
-      "apparent_temperature": 1.2,
+      "temperature": 4.8,
+      "humidity": 89,
+      "apparent_temperature": 1.3,
       "precipitation_probability": 5,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 12.7,
-      "uv": 0.5
+      "wind_speed": 13.4,
+      "uv": 0.6
      },
      {
       "time": "2026-12-21T12:00",
-      "temperature": 5.4,
-      "humidity": 88,
-      "apparent_temperature": 2.2,
+      "temperature": 5.7,
+      "humidity": 86,
+      "apparent_temperature": 2.1,
       "precipitation_probability": 10,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 12.1,
-      "uv": 0.9
+      "wind_speed": 14.7,
+      "uv": 0.65
      },
      {
       "time": "2026-12-21T13:00",
-      "temperature": 5.9,
-      "humidity": 89,
+      "temperature": 6.3,
+      "humidity": 84,
       "apparent_temperature": 2.7,
       "precipitation_probability": 25,
-      "precipitation": 0.2,
-      "weather_code": 61,
-      "wind_speed": 12.7,
-      "uv": 1.15
-     },
-     {
-      "time": "2026-12-21T14:00",
-      "temperature": 6.4,
-      "humidity": 88,
-      "apparent_temperature": 3.0,
-      "precipitation_probability": 38,
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 14.7,
+      "uv": 1.1
+     },
+     {
+      "time": "2026-12-21T14:00",
+      "temperature": 6.8,
+      "humidity": 83,
+      "apparent_temperature": 2.7,
+      "precipitation_probability": 38,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 19.1,
       "uv": 0.7
      },
      {
       "time": "2026-12-21T15:00",
       "temperature": 7.2,
-      "humidity": 85,
-      "apparent_temperature": 3.7,
+      "humidity": 84,
+      "apparent_temperature": 3.8,
       "precipitation_probability": 8,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 16.1,
-      "uv": 0.65
+      "wind_speed": 14.5,
+      "uv": 0.45
      },
      {
       "time": "2026-12-21T16:00",
-      "temperature": 7.5,
-      "humidity": 83,
+      "temperature": 7.7,
+      "humidity": 81,
       "apparent_temperature": 3.8,
       "precipitation_probability": 10,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 17.0,
+      "wind_speed": 18.0,
       "uv": 0.3
      },
      {
       "time": "2026-12-21T17:00",
-      "temperature": 7.5,
+      "temperature": 7.6,
       "humidity": 83,
-      "apparent_temperature": 3.9,
+      "apparent_temperature": 4.1,
       "precipitation_probability": 10,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 16.0,
+      "wind_speed": 15.7,
       "uv": 0.1
      },
      {
       "time": "2026-12-21T18:00",
-      "temperature": 7.2,
-      "humidity": 86,
+      "temperature": 7.4,
+      "humidity": 85,
       "apparent_temperature": 3.7,
       "precipitation_probability": 5,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 15.8,
-      "uv": 0.0
+      "wind_speed": 16.9,
+      "uv": 0.05
      },
      {
       "time": "2026-12-21T19:00",
-      "temperature": 7.0,
+      "temperature": 7.2,
+      "humidity": 89,
+      "apparent_temperature": 3.6,
+      "precipitation_probability": 3,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 16.9,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-21T20:00",
+      "temperature": 7.1,
       "humidity": 90,
       "apparent_temperature": 3.5,
       "precipitation_probability": 3,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 16.6,
-      "uv": 0.0
-     },
-     {
-      "time": "2026-12-21T20:00",
-      "temperature": 7.0,
-      "humidity": 91,
-      "apparent_temperature": 3.4,
-      "precipitation_probability": 3,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 17.2,
+      "wind_speed": 17.4,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T21:00",
-      "temperature": 7.1,
-      "humidity": 92,
+      "temperature": 7.2,
+      "humidity": 91,
       "apparent_temperature": 3.5,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 18.2,
+      "wind_speed": 18.0,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T22:00",
       "temperature": 7.3,
-      "humidity": 93,
-      "apparent_temperature": 3.5,
+      "humidity": 92,
+      "apparent_temperature": 3.4,
       "precipitation_probability": 5,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 20.0,
+      "wind_speed": 20.1,
       "uv": 0.0
      },
      {
       "time": "2026-12-21T23:00",
-      "temperature": 7.6,
+      "temperature": 7.5,
       "humidity": 94,
-      "apparent_temperature": 3.7,
+      "apparent_temperature": 3.6,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 21.4,
+      "wind_speed": 20.5,
       "uv": 0.0
      },
      {
       "time": "2026-12-22T00:00",
-      "temperature": 8.0,
+      "temperature": 7.8,
       "humidity": 95,
-      "apparent_temperature": 4.3,
+      "apparent_temperature": 3.8,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 21.2,
+      "wind_speed": 22.5,
       "uv": 0.0
      },
      {
       "time": "2026-12-22T01:00",
-      "temperature": 8.5,
-      "humidity": 92,
-      "apparent_temperature": 4.4,
+      "temperature": 8.3,
+      "humidity": 95,
+      "apparent_temperature": 4.2,
       "precipitation_probability": 8,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 23.4,
+      "wind_speed": 24.4,
       "uv": 0.0
      },
      {
       "time": "2026-12-22T02:00",
-      "temperature": 8.7,
-      "humidity": 93,
-      "apparent_temperature": 4.7,
+      "temperature": 8.6,
+      "humidity": 95,
+      "apparent_temperature": 4.5,
       "precipitation_probability": 3,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 23.3,
+      "wind_speed": 24.1,
       "uv": 0.0
      },
      {
       "time": "2026-12-22T03:00",
-      "temperature": 8.9,
-      "humidity": 93,
-      "apparent_temperature": 5.2,
+      "temperature": 8.8,
+      "humidity": 95,
+      "apparent_temperature": 4.8,
       "precipitation_probability": 0,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed": 21.8,
+      "precipitation": 0.4,
+      "weather_code": 61,
+      "wind_speed": 24.3,
       "uv": 0.0
      },
      {
       "time": "2026-12-22T04:00",
       "temperature": 9.2,
-      "humidity": 92,
-      "apparent_temperature": 5.0,
+      "humidity": 94,
+      "apparent_temperature": 5.6,
       "precipitation_probability": 10,
       "precipitation": 0.0,
       "weather_code": 3,
-      "wind_speed": 25.5,
+      "wind_speed": 21.3,
       "uv": 0.0
      },
      {
@@ -1200,7 +936,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 12.5,
-      "uv": 0.2
+      "uv": 0.15
      },
      {
       "time": "2026-12-22T11:00",
@@ -1211,7 +947,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 11.6,
-      "uv": 0.75
+      "uv": 0.8
      },
      {
       "time": "2026-12-22T12:00",
@@ -1233,7 +969,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 13.2,
-      "uv": 2.2
+      "uv": 2.35
      },
      {
       "time": "2026-12-22T14:00",
@@ -1255,7 +991,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 17.2,
-      "uv": 2.15
+      "uv": 2.2
      },
      {
       "time": "2026-12-22T16:00",
@@ -1266,7 +1002,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 17.0,
-      "uv": 1.45
+      "uv": 1.5
      },
      {
       "time": "2026-12-22T17:00",
@@ -1464,7 +1200,7 @@
       "precipitation": 0.0,
       "weather_code": 2,
       "wind_speed": 1.8,
-      "uv": 0.3
+      "uv": 0.25
      },
      {
       "time": "2026-12-23T11:00",
@@ -1475,7 +1211,7 @@
       "precipitation": 0.0,
       "weather_code": 1,
       "wind_speed": 1.1,
-      "uv": 1.05
+      "uv": 1.0
      },
      {
       "time": "2026-12-23T12:00",
@@ -1486,7 +1222,7 @@
       "precipitation": 0.0,
       "weather_code": 2,
       "wind_speed": 0.8,
-      "uv": 1.8
+      "uv": 1.65
      },
      {
       "time": "2026-12-23T13:00",
@@ -1497,7 +1233,7 @@
       "precipitation": 0.0,
       "weather_code": 2,
       "wind_speed": 3.3,
-      "uv": 2.35
+      "uv": 2.2
      },
      {
       "time": "2026-12-23T14:00",
@@ -1508,7 +1244,7 @@
       "precipitation": 0.0,
       "weather_code": 2,
       "wind_speed": 4.3,
-      "uv": 2.3
+      "uv": 2.5
      },
      {
       "time": "2026-12-23T15:00",
@@ -1519,7 +1255,7 @@
       "precipitation": 0.0,
       "weather_code": 3,
       "wind_speed": 4.6,
-      "uv": 2.2
+      "uv": 2.1
      },
      {
       "time": "2026-12-23T16:00",
@@ -1783,7 +1519,7 @@
       "precipitation": 0.0,
       "weather_code": 1,
       "wind_speed": 10.3,
-      "uv": 2.3
+      "uv": 2.25
      },
      {
       "time": "2026-12-24T16:00",
@@ -1794,7 +1530,7 @@
       "precipitation": 0.0,
       "weather_code": 1,
       "wind_speed": 9.7,
-      "uv": 1.65
+      "uv": 1.55
      },
      {
       "time": "2026-12-24T17:00",
@@ -2036,7 +1772,7 @@
       "precipitation": 0.0,
       "weather_code": 0,
       "wind_speed": 6.0,
-      "uv": 2.45
+      "uv": 2.6
      },
      {
       "time": "2026-12-25T15:00",
@@ -2047,7 +1783,7 @@
       "precipitation": 0.0,
       "weather_code": 0,
       "wind_speed": 7.1,
-      "uv": 2.2
+      "uv": 2.3
      },
      {
       "time": "2026-12-25T16:00",
@@ -2062,35 +1798,35 @@
      },
      {
       "time": "2026-12-25T17:00",
-      "temperature": 7.8,
-      "humidity": 76,
-      "apparent_temperature": 5.4,
+      "temperature": 7.4,
+      "humidity": 74,
+      "apparent_temperature": 4.9,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 0,
-      "wind_speed": 6.7,
-      "uv": 0.9
+      "wind_speed": 6.6,
+      "uv": 0.85
      },
      {
       "time": "2026-12-25T18:00",
-      "temperature": 6.1,
-      "humidity": 86,
-      "apparent_temperature": 3.8,
+      "temperature": 5.5,
+      "humidity": 82,
+      "apparent_temperature": 3.0,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 0,
-      "wind_speed": 5.7,
+      "wind_speed": 5.6,
       "uv": 0.2
      },
      {
       "time": "2026-12-25T19:00",
-      "temperature": 4.4,
-      "humidity": 93,
-      "apparent_temperature": 2.2,
+      "temperature": 4.1,
+      "humidity": 87,
+      "apparent_temperature": 1.6,
       "precipitation_probability": 0,
       "precipitation": 0.0,
       "weather_code": 0,
-      "wind_speed": 4.8,
+      "wind_speed": 4.5,
       "uv": 0.0
      },
      {
@@ -2267,7 +2003,7 @@
       "precipitation": 0.0,
       "weather_code": 45,
       "wind_speed": 1.5,
-      "uv": 1.15
+      "uv": 1.2
      },
      {
       "time": "2026-12-26T12:00",
@@ -2278,7 +2014,7 @@
       "precipitation": 0.0,
       "weather_code": 45,
       "wind_speed": 1.1,
-      "uv": 1.85
+      "uv": 1.9
      },
      {
       "time": "2026-12-26T13:00",
@@ -2289,7 +2025,7 @@
       "precipitation": 0.0,
       "weather_code": 45,
       "wind_speed": 0.7,
-      "uv": 2.3
+      "uv": 2.35
      },
      {
       "time": "2026-12-26T14:00",
@@ -2400,38 +2136,291 @@
       "weather_code": 0,
       "wind_speed": 4.5,
       "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T00:00",
+      "temperature": 1.2,
+      "humidity": 89,
+      "apparent_temperature": -1.7,
+      "precipitation_probability": 0,
+      "precipitation": 0.0,
+      "weather_code": 0,
+      "wind_speed": 4.7,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T01:00",
+      "temperature": 0.9,
+      "humidity": 89,
+      "apparent_temperature": -2.0,
+      "precipitation_probability": 0,
+      "precipitation": 0.0,
+      "weather_code": 0,
+      "wind_speed": 4.3,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T02:00",
+      "temperature": 0.8,
+      "humidity": 89,
+      "apparent_temperature": -1.9,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 2.6,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T03:00",
+      "temperature": 0.7,
+      "humidity": 90,
+      "apparent_temperature": -1.7,
+      "precipitation_probability": 2,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 1.1,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T04:00",
+      "temperature": 0.6,
+      "humidity": 91,
+      "apparent_temperature": -2.0,
+      "precipitation_probability": 3,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 2.5,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T05:00",
+      "temperature": 0.4,
+      "humidity": 93,
+      "apparent_temperature": -2.5,
+      "precipitation_probability": 4,
+      "precipitation": 0.0,
+      "weather_code": 45,
+      "wind_speed": 4.4,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T06:00",
+      "temperature": 0.1,
+      "humidity": 96,
+      "apparent_temperature": -3.0,
+      "precipitation_probability": 5,
+      "precipitation": 0.0,
+      "weather_code": 45,
+      "wind_speed": 6.0,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T07:00",
+      "temperature": 0.0,
+      "humidity": 98,
+      "apparent_temperature": -3.2,
+      "precipitation_probability": 7,
+      "precipitation": 0.0,
+      "weather_code": 45,
+      "wind_speed": 7.3,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T08:00",
+      "temperature": 0.0,
+      "humidity": 99,
+      "apparent_temperature": -3.2,
+      "precipitation_probability": 8,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 7.6,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T09:00",
+      "temperature": 0.2,
+      "humidity": 98,
+      "apparent_temperature": -3.1,
+      "precipitation_probability": 9,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 7.7,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T10:00",
+      "temperature": 0.8,
+      "humidity": 96,
+      "apparent_temperature": -2.6,
+      "precipitation_probability": 10,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 8.5,
+      "uv": 0.35
+     },
+     {
+      "time": "2026-12-27T11:00",
+      "temperature": 2.2,
+      "humidity": 91,
+      "apparent_temperature": -1.5,
+      "precipitation_probability": 8,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 11.5,
+      "uv": 1.1
+     },
+     {
+      "time": "2026-12-27T12:00",
+      "temperature": 4.1,
+      "humidity": 84,
+      "apparent_temperature": -0.1,
+      "precipitation_probability": 6,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 15.4,
+      "uv": 1.7
+     },
+     {
+      "time": "2026-12-27T13:00",
+      "temperature": 5.5,
+      "humidity": 77,
+      "apparent_temperature": 0.9,
+      "precipitation_probability": 3,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 18.9,
+      "uv": 2.0
+     },
+     {
+      "time": "2026-12-27T14:00",
+      "temperature": 6.3,
+      "humidity": 71,
+      "apparent_temperature": 1.2,
+      "precipitation_probability": 0,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 21.4,
+      "uv": 2.05
+     },
+     {
+      "time": "2026-12-27T15:00",
+      "temperature": 6.7,
+      "humidity": 65,
+      "apparent_temperature": 1.2,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 23.7,
+      "uv": 1.85
+     },
+     {
+      "time": "2026-12-27T16:00",
+      "temperature": 6.6,
+      "humidity": 62,
+      "apparent_temperature": 0.9,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 3,
+      "wind_speed": 24.2,
+      "uv": 1.45
+     },
+     {
+      "time": "2026-12-27T17:00",
+      "temperature": 6.0,
+      "humidity": 65,
+      "apparent_temperature": 0.6,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 22.2,
+      "uv": 0.85
+     },
+     {
+      "time": "2026-12-27T18:00",
+      "temperature": 5.0,
+      "humidity": 70,
+      "apparent_temperature": 0.1,
+      "precipitation_probability": 2,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 18.9,
+      "uv": 0.2
+     },
+     {
+      "time": "2026-12-27T19:00",
+      "temperature": 4.1,
+      "humidity": 75,
+      "apparent_temperature": -0.4,
+      "precipitation_probability": 2,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 16.6,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T20:00",
+      "temperature": 3.7,
+      "humidity": 78,
+      "apparent_temperature": -0.9,
+      "precipitation_probability": 2,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 17.3,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T21:00",
+      "temperature": 3.4,
+      "humidity": 79,
+      "apparent_temperature": -1.6,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 19.6,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T22:00",
+      "temperature": 3.1,
+      "humidity": 81,
+      "apparent_temperature": -2.1,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 2,
+      "wind_speed": 20.6,
+      "uv": 0.0
+     },
+     {
+      "time": "2026-12-27T23:00",
+      "temperature": 2.4,
+      "humidity": 83,
+      "apparent_temperature": -2.5,
+      "precipitation_probability": 1,
+      "precipitation": 0.0,
+      "weather_code": 1,
+      "wind_speed": 19.1,
+      "uv": 0.0
      }
     ],
     "daily": [
      {
-      "date": "2026-12-20",
-      "weather_code": 3,
-      "temperature_max": 8.8,
-      "temperature_min": 3.0,
-      "precipitation_probability": 3,
-      "precipitation": 0.1,
-      "uv_max": 1.3,
-      "sunrise": "2026-12-20T08:43",
-      "sunset": "2026-12-20T17:56"
-     },
-     {
       "date": "2026-12-21",
-      "weather_code": 61,
-      "temperature_max": 8.0,
+      "weather_code": 3,
+      "temperature_max": 7.8,
       "temperature_min": 2.4,
       "precipitation_probability": 38,
-      "precipitation": 0.2,
-      "uv_max": 1.15,
+      "precipitation": 0.0,
+      "uv_max": 1.1,
       "sunrise": "2026-12-21T08:43",
       "sunset": "2026-12-21T17:57"
      },
      {
       "date": "2026-12-22",
-      "weather_code": 3,
+      "weather_code": 61,
       "temperature_max": 9.4,
       "temperature_min": 4.3,
       "precipitation_probability": 13,
-      "precipitation": 0.1,
+      "precipitation": 0.5,
       "uv_max": 2.5,
       "sunrise": "2026-12-22T08:44",
       "sunset": "2026-12-22T17:57"
@@ -2443,7 +2432,7 @@
       "temperature_min": 4.0,
       "precipitation_probability": 0,
       "precipitation": 0.0,
-      "uv_max": 2.35,
+      "uv_max": 2.5,
       "sunrise": "2026-12-23T08:44",
       "sunset": "2026-12-23T17:58"
      },
@@ -2461,11 +2450,11 @@
      {
       "date": "2026-12-25",
       "weather_code": 45,
-      "temperature_max": 8.8,
+      "temperature_max": 8.4,
       "temperature_min": -0.7,
       "precipitation_probability": 0,
       "precipitation": 0.0,
-      "uv_max": 2.45,
+      "uv_max": 2.6,
       "sunrise": "2026-12-25T08:45",
       "sunset": "2026-12-25T17:59"
      },
@@ -2479,6 +2468,17 @@
       "uv_max": 2.45,
       "sunrise": "2026-12-26T08:46",
       "sunset": "2026-12-26T18:00"
+     },
+     {
+      "date": "2026-12-27",
+      "weather_code": 45,
+      "temperature_max": 6.7,
+      "temperature_min": -0.0,
+      "precipitation_probability": 10,
+      "precipitation": 0.0,
+      "uv_max": 2.05,
+      "sunrise": "2026-12-27T08:46",
+      "sunset": "2026-12-27T18:00"
      }
     ]
    }
