@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T02:17:10+01:00",
+ "generated_at": "2026-12-26T08:25:40+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -94,11 +94,11 @@
    },
    {
     "time": "2026-12-26T16:00",
-    "uv": 1.65
+    "uv": 1.7
    },
    {
     "time": "2026-12-26T17:00",
-    "uv": 0.85
+    "uv": 0.9
    },
    {
     "time": "2026-12-26T18:00",
