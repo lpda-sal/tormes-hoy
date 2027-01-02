@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T21:54:01+01:00",
+ "generated_at": "2027-01-02T03:01:01+01:00",
  "app": {
   "name": "Tormes Hoy",
   "short_name": "Tormes Hoy"
@@ -20,7 +20,7 @@
    "attribution": "© AEMET. Información elaborada por AEMET"
   },
   "fetched_at": "2026-12-31T08:59:32+01:00",
-  "error": "GET https://opendata.aemet.es/opendata/api/observacion/convencional/datos/estacion/2870X failed: The read operation timed out",
+  "error": "GET https://opendata.aemet.es/opendata/api/observacion/convencional/datos/estacion/2870X failed: HTTP Error 502: Bad Gateway",
   "data": {
    "time": "2026-12-31T08:00:00+01:00",
    "station": "2870X",
@@ -35,27 +35,27 @@
   }
  },
  "weather_now_model": {
-  "status": "stale",
+  "status": "ok",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
   },
   "data": {
-   "time": "2027-01-01T13:45",
-   "temperature": 7.4,
-   "apparent_temperature": 2.3,
-   "humidity": 80,
+   "time": "2027-01-02T03:00",
+   "temperature": 7.3,
+   "apparent_temperature": 2.5,
+   "humidity": 89,
    "weather_code": 3,
-   "wind_speed": 26.0,
-   "wind_gust": 47.9,
-   "wind_direction": 256,
+   "wind_speed": 25.3,
+   "wind_gust": 54.7,
+   "wind_direction": 237,
    "precipitation": 0.0,
-   "uv": 2.3
+   "uv": 0.0
   }
  },
  "today": {
-  "status": "stale",
+  "status": "ok",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
@@ -63,53 +63,251 @@
   },
   "data": [
    {
-    "time": "2027-01-01T21:00",
-    "temperature": 7.0,
+    "time": "2027-01-02T03:00",
+    "temperature": 7.3,
+    "humidity": 89,
+    "apparent_temperature": 2.5,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "weather_code": 3,
+    "wind_speed": 25.3,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T04:00",
+    "temperature": 7.9,
+    "humidity": 85,
+    "apparent_temperature": 2.3,
+    "precipitation_probability": 15,
+    "precipitation": 0.0,
+    "weather_code": 3,
+    "wind_speed": 30.9,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T05:00",
+    "temperature": 8.0,
+    "humidity": 87,
+    "apparent_temperature": 2.2,
+    "precipitation_probability": 18,
+    "precipitation": 0.0,
+    "weather_code": 3,
+    "wind_speed": 32.6,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T06:00",
+    "temperature": 8.0,
+    "humidity": 90,
+    "apparent_temperature": 2.7,
+    "precipitation_probability": 38,
+    "precipitation": 0.1,
+    "weather_code": 61,
+    "wind_speed": 30.5,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T07:00",
+    "temperature": 8.2,
     "humidity": 91,
-    "apparent_temperature": 2.4,
-    "precipitation_probability": 0,
-    "precipitation": 0.0,
-    "weather_code": 3,
-    "wind_speed": 23.9,
+    "apparent_temperature": 3.3,
+    "precipitation_probability": 50,
+    "precipitation": 0.2,
+    "weather_code": 61,
+    "wind_speed": 28.7,
     "uv": 0.0
    },
    {
-    "time": "2027-01-01T22:00",
-    "temperature": 7.0,
+    "time": "2027-01-02T08:00",
+    "temperature": 8.7,
     "humidity": 89,
-    "apparent_temperature": 1.9,
-    "precipitation_probability": 0,
-    "precipitation": 0.0,
-    "weather_code": 3,
-    "wind_speed": 26.9,
+    "apparent_temperature": 3.8,
+    "precipitation_probability": 45,
+    "precipitation": 0.1,
+    "weather_code": 61,
+    "wind_speed": 28.1,
     "uv": 0.0
    },
    {
-    "time": "2027-01-01T23:00",
-    "temperature": 6.9,
+    "time": "2027-01-02T09:00",
+    "temperature": 8.7,
     "humidity": 89,
+    "apparent_temperature": 3.8,
+    "precipitation_probability": 48,
+    "precipitation": 0.1,
+    "weather_code": 61,
+    "wind_speed": 28.4,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T10:00",
+    "temperature": 8.8,
+    "humidity": 89,
+    "apparent_temperature": 3.8,
+    "precipitation_probability": 30,
+    "precipitation": 0.1,
+    "weather_code": 61,
+    "wind_speed": 29.3,
+    "uv": 0.05
+   },
+   {
+    "time": "2027-01-02T11:00",
+    "temperature": 9.0,
+    "humidity": 90,
+    "apparent_temperature": 4.5,
+    "precipitation_probability": 15,
+    "precipitation": 0.0,
+    "weather_code": 3,
+    "wind_speed": 27.0,
+    "uv": 0.1
+   },
+   {
+    "time": "2027-01-02T12:00",
+    "temperature": 9.7,
+    "humidity": 91,
+    "apparent_temperature": 4.8,
+    "precipitation_probability": 23,
+    "precipitation": 0.2,
+    "weather_code": 61,
+    "wind_speed": 30.6,
+    "uv": 0.25
+   },
+   {
+    "time": "2027-01-02T13:00",
+    "temperature": 10.4,
+    "humidity": 88,
+    "apparent_temperature": 6.4,
+    "precipitation_probability": 28,
+    "precipitation": 0.1,
+    "weather_code": 3,
+    "wind_speed": 24.8,
+    "uv": 0.25
+   },
+   {
+    "time": "2027-01-02T14:00",
+    "temperature": 11.4,
+    "humidity": 86,
+    "apparent_temperature": 7.5,
+    "precipitation_probability": 40,
+    "precipitation": 0.3,
+    "weather_code": 80,
+    "wind_speed": 25.2,
+    "uv": 0.35
+   },
+   {
+    "time": "2027-01-02T15:00",
+    "temperature": 11.7,
+    "humidity": 83,
+    "apparent_temperature": 8.0,
+    "precipitation_probability": 60,
+    "precipitation": 0.6,
+    "weather_code": 80,
+    "wind_speed": 24.1,
+    "uv": 0.2
+   },
+   {
+    "time": "2027-01-02T16:00",
+    "temperature": 11.4,
+    "humidity": 84,
+    "apparent_temperature": 7.5,
+    "precipitation_probability": 58,
+    "precipitation": 0.9,
+    "weather_code": 80,
+    "wind_speed": 24.4,
+    "uv": 0.15
+   },
+   {
+    "time": "2027-01-02T17:00",
+    "temperature": 10.9,
+    "humidity": 82,
+    "apparent_temperature": 7.1,
+    "precipitation_probability": 45,
+    "precipitation": 0.4,
+    "weather_code": 80,
+    "wind_speed": 22.9,
+    "uv": 0.2
+   },
+   {
+    "time": "2027-01-02T18:00",
+    "temperature": 10.0,
+    "humidity": 76,
+    "apparent_temperature": 6.0,
+    "precipitation_probability": 20,
+    "precipitation": 0.0,
+    "weather_code": 3,
+    "wind_speed": 20.6,
+    "uv": 0.2
+   },
+   {
+    "time": "2027-01-02T19:00",
+    "temperature": 9.0,
+    "humidity": 82,
+    "apparent_temperature": 5.4,
+    "precipitation_probability": 25,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 18.1,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T20:00",
+    "temperature": 8.5,
+    "humidity": 86,
+    "apparent_temperature": 5.4,
+    "precipitation_probability": 20,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 15.1,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T21:00",
+    "temperature": 7.7,
+    "humidity": 82,
+    "apparent_temperature": 4.7,
+    "precipitation_probability": 13,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed": 11.9,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T22:00",
+    "temperature": 6.7,
+    "humidity": 85,
+    "apparent_temperature": 2.6,
+    "precipitation_probability": 5,
+    "precipitation": 0.0,
+    "weather_code": 1,
+    "wind_speed": 19.0,
+    "uv": 0.0
+   },
+   {
+    "time": "2027-01-02T23:00",
+    "temperature": 5.8,
+    "humidity": 84,
     "apparent_temperature": 1.8,
-    "precipitation_probability": 0,
+    "precipitation_probability": 5,
     "precipitation": 0.0,
-    "weather_code": 3,
-    "wind_speed": 26.8,
+    "weather_code": 1,
+    "wind_speed": 16.8,
     "uv": 0.0
    }
   ]
  },
  "uv": {
-  "status": "stale",
+  "status": "ok",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
   },
   "data": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "threshold": 3,
    "now": 0.0,
    "now_level": "low",
-   "max": 2.3,
+   "max": 0.35,
    "max_time": "14:00",
    "max_level": "low",
    "protection": null
@@ -135,7 +333,7 @@
   }
  },
  "next_days": {
-  "status": "stale",
+  "status": "ok",
   "source": {
    "name": "openmeteo",
    "label": "Open-Meteo",
@@ -143,68 +341,57 @@
   },
   "data": [
    {
-    "date": "2027-01-01",
-    "weather_code": 3,
-    "temperature_max": 8.3,
-    "temperature_min": 1.1,
-    "precipitation_probability": 0,
-    "precipitation": 0.0,
-    "uv_max": 2.3,
-    "sunrise": "2027-01-01T08:47",
-    "sunset": "2027-01-01T18:04"
-   },
-   {
     "date": "2027-01-02",
     "weather_code": 80,
-    "temperature_max": 12.1,
-    "temperature_min": 7.0,
-    "precipitation_probability": 53,
-    "precipitation": 2.4,
-    "uv_max": 0.3,
+    "temperature_max": 11.7,
+    "temperature_min": 4.9,
+    "precipitation_probability": 60,
+    "precipitation": 3.1,
+    "uv_max": 0.35,
     "sunrise": "2027-01-02T08:47",
     "sunset": "2027-01-02T18:05"
    },
    {
     "date": "2027-01-03",
     "weather_code": 61,
-    "temperature_max": 12.0,
-    "temperature_min": 5.7,
-    "precipitation_probability": 60,
-    "precipitation": 2.5,
-    "uv_max": 1.6,
+    "temperature_max": 11.6,
+    "temperature_min": 2.8,
+    "precipitation_probability": 45,
+    "precipitation": 1.1,
+    "uv_max": 0.75,
     "sunrise": "2027-01-03T08:47",
     "sunset": "2027-01-03T18:06"
    },
    {
     "date": "2027-01-04",
     "weather_code": 61,
-    "temperature_max": 11.7,
-    "temperature_min": 2.9,
-    "precipitation_probability": 15,
-    "precipitation": 1.4,
-    "uv_max": 1.3,
+    "temperature_max": 12.4,
+    "temperature_min": 6.9,
+    "precipitation_probability": 25,
+    "precipitation": 0.4,
+    "uv_max": 1.1,
     "sunrise": "2027-01-04T08:47",
     "sunset": "2027-01-04T18:07"
    },
    {
     "date": "2027-01-05",
-    "weather_code": 3,
-    "temperature_max": 11.2,
-    "temperature_min": -0.6,
-    "precipitation_probability": 0,
+    "weather_code": 45,
+    "temperature_max": 12.4,
+    "temperature_min": 1.6,
+    "precipitation_probability": 1,
     "precipitation": 0.0,
-    "uv_max": 2.65,
+    "uv_max": 2.7,
     "sunrise": "2027-01-05T08:47",
     "sunset": "2027-01-05T18:08"
    },
    {
     "date": "2027-01-06",
     "weather_code": 45,
-    "temperature_max": 15.0,
-    "temperature_min": -0.3,
+    "temperature_max": 10.9,
+    "temperature_min": 3.0,
     "precipitation_probability": 0,
     "precipitation": 0.0,
-    "uv_max": 2.55,
+    "uv_max": 2.7,
     "sunrise": "2027-01-06T08:47",
     "sunset": "2027-01-06T18:09"
    },
@@ -215,9 +402,20 @@
     "temperature_min": 0.8,
     "precipitation_probability": 0,
     "precipitation": 0.0,
-    "uv_max": 2.55,
+    "uv_max": 2.5,
     "sunrise": "2027-01-07T08:47",
     "sunset": "2027-01-07T18:10"
+   },
+   {
+    "date": "2027-01-08",
+    "weather_code": 3,
+    "temperature_max": 13.3,
+    "temperature_min": 0.9,
+    "precipitation_probability": 0,
+    "precipitation": 0.0,
+    "uv_max": 2.3,
+    "sunrise": "2027-01-08T08:47",
+    "sunset": "2027-01-08T18:11"
    }
   ]
  }
